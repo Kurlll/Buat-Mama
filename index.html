@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    
+    <meta charset="UTF-8">
+    <title>Happy valentine</title>
+    <script src="kurkur.js"></script>
+    <style>
+        body {
+            margin: 50px;
+            padding: 50px;
+            height: 100vh;
+            display: flex;
+            justify-content: flex-start;
+            align-items: center;
+            font-family: Arial, sans-serif;
+            text-align: center;
+            overflow: hidden;
+            background-image: url(https://png.pngtree.com/thumb_back/fw800/background/20221108/pngtree-love-and-valentine-day-image_1434792.jpg);
+            background-size: cover;
+            background-position: center;
+        }
+
+        .card {
+            background-image: url(https://static.vecteezy.com/system/resources/previews/037/152/639/non_2x/hand-drawn-doodle-cartoon-style-illustration-of-cute-kawaii-love-letter-for-valentines-day-png.png);
+            background-position: center;
+            background-size: cover;
+            padding: 30px 20px;
+            border-radius: 30px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+            animation: fadeIn 2s ease-in-out;
+        }
+
+        h2 {
+        font-size
+        
+        }
+
+        h1 {
+            color: #ffffff;
+            font-size: 20px;
+            margin-bottom: 0px;
+        }
+
+        p {
+            font-size: 18px;
+            color: #ffffff;
+        }
+
+        .btn {
+            margin-top: 20px;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 25px;
+            background: #464646;
+            color: white;
+            font-size: 16px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .btn:hover {                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                               
+            background: #e84345;
+            transform: scale(1.1);
+        }
+
+        @keyframes fadeIn {
+            from {opacity: 0; transform: translateY(20px);}
+            to {opacity: 1; transform: translateY(0);}
+        }
+    </style>
+</head>
+<body>
+    <audio autoplay>
+        <source src="bunda.mp3" type="audio/mpeg">
+      </audio>
+<div class="card">
+    
+    <h2>🎉 Happy Birthday My Mom!🎉</h2>
+    <p> ada sedikit surat buat mama ni
+     </p>
+   <a href="flowwerrr.html"> <button class="btn">pencet ini💌</button></a> 
+        <link rel="stylesheet" href="style.css">
+    </button>
+</div>
+<div class="hearts"></div>
+<script>
+    const container = document.querySelector('.hearts');
+    
+    function createLove() {
+      const love = document.createElement('span');
+      love.innerHTML = '💖';
+    
+      love.style.position = 'absolute';
+      love.style.left = Math.random() * 100 + 'vw';
+      love.style.top = '-20px';
+      love.style.fontSize = (15 + Math.random() * 25) + 'px';
+    
+      container.appendChild(love);
+    
+      let pos = 0;
+      const fall = setInterval(() => {
+        pos += 2;
+        love.style.top = pos + 'px';
+      }, 20);
+    
+      setTimeout(() => {
+        clearInterval(fall);
+        love.remove();
+      }, 5000);
+    }
+    
+    setInterval(createLove, 300);
+    </script>
+
+
+ 
+</body>
+</html>

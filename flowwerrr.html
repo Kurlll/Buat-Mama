@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Untuk Ibu 💖</title>
+  <style>
+    body {
+      margin: 0;
+      height: 100vh;
+      background: linear-gradient(135deg, pink, lightcoral);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      overflow: hidden;
+    }
+
+    /* tombol awal */
+    .open-btn {
+      padding: 15px 25px;
+      font-size: 18px;
+      border: none;
+      border-radius: 10px;
+      background: white;
+      cursor: pointer;
+    }
+
+    /* note */
+    .note {
+      display: none;
+      position: absolute;
+      width: 750px;
+      padding: 20px;
+      background: #fff9c4;
+      border-radius: 10px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+      font-family: cursive;
+      text-align: left;
+    }
+
+    /* hearts */
+    .hearts span {
+      position: absolute;
+      color: red;
+      font-size: 20px;
+      animation: jatuh 5s linear infinite;
+    }
+
+    @keyframes jatuh {
+      0% { transform: translateY(-10vh); opacity: 1; }
+      100% { transform: translateY(100vh); opacity: 0; }
+    }
+  </style>
+</head>
+
+<body>
+
+<!-- tombol buka -->
+<button class="open-btn" onclick="buka()">Buka Surat 💌</button>
+
+<!-- note -->
+<div class="note" id="note">
+  happy mother's day, mom 💖<br><br>
+  Makasih udah selalu ada buat aku,<br>
+  sehat selalu ya bu 🥺💐
+  Selamat Hari Ibu 💖
+
+  Selamat Hari Ibu 💖
+
+  Ma, makasih ya… untuk semua yang sudah mama lakukan selama ini. <br>
+  Hal-hal kecil yang mungkin Darril sering anggap biasa, ternyata besar banget artinya.<br>
+  Darril tahu mama selalu berusaha kasih yang terbaik, tanpa pernah benar-benar mengeluh.<br>
+  
+  Maaf ya ma, kalau Darril masih sering bikin mama capek,
+  kadang gak nurut, atau tanpa sadar nyakitin perasaan mama.<br>
+  Darril sadar, mungkin Darril belum jadi anak yang mama harapkan sepenuhnya.<br>
+  
+  Darril sering kepikiran, gimana capeknya mama setiap hari,
+  tetap kuat walaupun lelah, tetap sabar walaupun mungkin hati lagi gak baik-baik saja.<br>
+  Semua mama lakuin demi Darril, dan Darril kadang merasa belum bisa balas semuanya.<br><br>
+  
+  Tapi ma… Darril sayang banget sama mama 🥺
+  Mungkin Darril jarang bilang, tapi mama itu segalanya buat Darril.<br><br>
+  
+  Terima kasih karena mama selalu ada,
+  selalu sabar ngadepin Darril,
+  dan tetap sayang walaupun Darril masih banyak kurangnya.<br><br>
+  
+  Darril cuma berharap mama selalu sehat,
+  panjang umur, dan selalu bahagia ya ma 💐
+  Semoga suatu hari nanti, Darril bisa bikin mama bangga
+  dan bisa bahagiain mama lebih dari sekarang.<br><br>
+  
+  Sekali lagi, maaf ya ma kalau selama ini Darril belum cukup baik.<br>
+  Tapi Darril akan terus berusaha jadi anak yang lebih baik untuk mama.<br><br>
+  
+  Darril sayang mama, selalu… selamanya 💖
+</div>
+
+<!-- audio -->
+<audio id="music" loop>
+  <source src="bunda.mp3" type="audio/mpeg">
+</audio>
+
+<!-- hearts -->
+<div class="hearts" id="hearts"></div>
+
+<script>
+function buka() {
+  // tampilkan note
+  document.getElementById("note").style.display = "block";
+
+  // sembunyiin tombol
+  document.querySelector(".open-btn").style.display = "none";
+
+  // play musik
+  document.getElementById("music").play();
+
+  // mulai love jatuh
+  setInterval(() => {
+    const love = document.createElement("span");
+    love.innerHTML = "💖";
+    love.style.left = Math.random() * 100 + "vw";
+    document.getElementById("hearts").appendChild(love);
+
+    setTimeout(() => {
+      love.remove();
+    }, 5000);
+  }, 300);
+}
+</script>
+<link rel="stylesheet" href="second.css">
+</body>
+</html>
